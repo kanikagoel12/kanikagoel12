@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kanikagoel12/kanikagoel12/main/banner.png" alt="Welcome Banner" width="100%">
+  <img src="https://raw.githubusercontent.com/kanikagoel12/kanikagoel12/main/discord welcome banner.jpg" alt="Welcome Banner" width="100%">
 </p>
 
 
