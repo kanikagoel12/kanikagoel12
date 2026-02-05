@@ -88,7 +88,7 @@ Designed for clean UI and good developer branding.
 
 ## 🔥 **LeetCode Stats**
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/kanikagoel688?theme=dark&font=Montserrat&ext=heatmap" />
+  <img src="https://leetcard.jacoblin.cool/kanika_goel?theme=dark&font=Montserrat&ext=heatmap" />
 </p>
 
 ---
