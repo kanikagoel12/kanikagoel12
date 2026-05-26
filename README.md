@@ -78,13 +78,6 @@ Designed for clean UI and good developer branding.
 
 ---
 
-## 📊 **GitHub Stats**
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kanikagoel12&show_icons=true&theme=react" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanikagoel12&layout=compact&theme=react" height="170" />
-</p>
-
----
 
 ## 🔥 **LeetCode Stats**
 <p align="center">
